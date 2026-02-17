@@ -1,0 +1,10 @@
+services:
+  cpg-explorer:
+    build:
+      context: .
+      dockerfile: web/Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - DATABASE_PATH=/app/cpg.db
+    restart: always

@@ -7,3 +7,6 @@
 [submodule "prometheus-adapter"]
 	path = prometheus-adapter
 	url = https://github.com/kubernetes-sigs/prometheus-adapter.git
+[submodule "pushgateway"]
+	path = pushgateway
+	url = https://github.com/prometheus/pushgateway.git
